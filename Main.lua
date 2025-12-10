@@ -109,7 +109,7 @@ getgenv().ExunysDeveloperAimbot = {
 		LockMode = 1, -- 1 = CFrame; 2 = mousemoverel
 		LockPart = "Head", -- Body part to lock on
 
-		TriggerKey = Enum.UserInputType.MouseButton3,
+		TriggerKey = Enum.UserInputType.MouseButton4,
 		Toggle = false
 	},
 
@@ -397,5 +397,6 @@ end
 Environment.Load = Load -- ExunysDeveloperAimbot.Load()
 
 setmetatable(Environment, {__call = Load})
+
 
 return Environment
